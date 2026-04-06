@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build -w packages/landing-page",
+  "outputDirectory": "packages/landing-page/public",
+  "installCommand": "npm ci",
+  "framework": null,
+  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- packages/landing-page/"
+}
